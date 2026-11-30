@@ -1,5 +1,5 @@
 {
-  "posted_date": "2026-11-30T00:52:46.524Z",
+  "posted_date": "2026-11-30T01:42:31.784Z",
   "members": {
     "Absarokee": [
       {
@@ -483,6 +483,14 @@
         "name": "Traian"
       },
       {
+        "callsign": "K7KVD",
+        "name": "Kyle"
+      },
+      {
+        "callsign": "KF7SQD",
+        "name": "Ted"
+      },
+      {
         "callsign": "KI7APZ",
         "name": "Pete"
       },
@@ -509,10 +517,6 @@
       {
         "callsign": "W7MG",
         "name": "Joe"
-      },
-      {
-        "callsign": "KF7SQD",
-        "name": "Ted"
       }
     ],
     "Kennewick, WA": [
