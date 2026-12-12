@@ -1,5 +1,5 @@
 {
-  "posted_date": "2026-12-12T01:02:21.858Z",
+  "posted_date": "2026-12-12T08:40:18.678Z",
   "members": {
     "Absarokee": [
       {
@@ -49,6 +49,10 @@
         "name": "Matt"
       },
       {
+        "callsign": "KC7PEV",
+        "name": "Ron"
+      },
+      {
         "callsign": "KD7TQM",
         "name": "Norm"
       },
@@ -63,10 +67,6 @@
       {
         "callsign": "KK7NNE",
         "name": "Mickey"
-      },
-      {
-        "callsign": "KC7PEV",
-        "name": "Ron"
       }
     ],
     "Bigfork": [
